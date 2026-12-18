@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.env
+.mcp.json
+data/
+knowledge_sources/**/*.pdf
+knowledge_sources/**/*.docx
+knowledge_sources/**/*.doc
+*.log
